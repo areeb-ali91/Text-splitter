@@ -20,7 +20,10 @@ Built with Python and Tkinter. No installation needed beyond Python itself.
 
 ## Screenshots
 
-> *(Add screenshots here)*
+> <img width="356" height="605" alt="image" src="https://github.com/user-attachments/assets/67a9d28c-b3ac-486d-b649-c9d376c12fbe" />
+<img width="360" height="606" alt="image" src="https://github.com/user-attachments/assets/b4af8354-d7cd-4409-9b20-9425845ec0d7" />
+
+
 
 ---
 
